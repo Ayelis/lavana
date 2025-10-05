@@ -1,0 +1,12 @@
+/* Main style sheet for 'The Accursed Tower'
+
+
+*/
+
+html{
+	font-family:Verdana,Geneva,sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	color:#fff;
+	background-color:#000;
+}
